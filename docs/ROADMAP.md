@@ -567,6 +567,15 @@ Travail sur la branche `claude/keen-faraday-bcryji`, **sans fusion sur `main`** 
 - Cycle 2, suite (03:00 → 03:25 UTC) : icônes de ressources détourées (15 images), croix des fenêtres et paliers d'Événements remis en place (régression du cycle 1), toasts avec icône, boutons inactifs lisibles ; **Démanteler demande une confirmation** ; nom des équipements au Marché ; décimales à la française ; icône peinte « Code promo » (SpriteCook) ; état vide de la Forge avec action ; boutons Fermer en double retirés (7 fenêtres) ; cases d'équipement vides d'un seul style.
 - Arrêt forcé de 03:25 à 07:30 UTC (limite d'utilisation) : le second test « nouveau joueur » et la seconde critique artistique n'ont pas pu aboutir.
 
+## ✅ Version 1.121.0 — Vague D : les 12 derniers héros (101 en tout)
+
+- **12 nouveaux héros** avec leur portrait peint (Figma) : Jehan Porte-Bannière, Pip Tourne-Clé, Agnès Fourche, Oumar Vent-Sec (Communs) ; Vigo Cendre-Lente, Nadja Ciel-Bas, Bérangère Tour-de-Garde, Kaïs Sable-Mouvant (Peu communs) ; Théodric Marteau-Pâle, Esmée Racine-Noire, Iolo Chant-des-Astres (Rares) ; Grimald Cœur-de-Forge (Épique). Compétences, aura de chef, histoire, réplique de fiche et 3 répliques chacun.
+- **Les 50 héros prévus sont tous là** : 101 héros (les 100 du plan + Nyxa). Répartition : 28 Communs, 26 Peu communs, 22 Rares, 14 Épiques, 8 Légendaires, 3 Mythiques. Les Communs et Peu communs (54) sont plus du double des héros rares au-dessus (25) : les doublons deviennent rares.
+- Tests : 101 héros, répartition finale, et pour chacun des 12 nouveaux : héros jouable, portrait, répliques.
+- **Ordre des tours** plus lisible : vignettes plus grandes, celle qui joue détachée des suivantes, le boss cerclé d'or.
+- **Écran de victoire** : les notifications (nouvelle couture…) s'affichent tout en bas, sans cacher « Victoire » ni les boutons.
+- **Fiche héros plus robuste** : si l'identifiant du héros manque, elle le retrouve par son exemplaire ; un héros introuvable affiche un message au lieu de l'écran d'erreur.
+
 ## ✅ Version 1.120.0 — Combat : prévisualisation tactique, barre du boss, Lien
 
 - **Donjon des familles : liste allégée**. Seuls s'affichent les étages conquis, l'étage ouvert, les deux suivants et le prochain Gardien (avec son numéro) ; le reste tient en une ligne. L'écran défile tout seul jusqu'à l'étage à jouer. « Sans énergie » n'est plus répété sur chaque ligne verrouillée.

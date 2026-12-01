@@ -1,6 +1,8 @@
 // RÉPLIQUES DES HÉROS — ce qu'ils disent quand on touche leur portrait (fiche du héros),
 // et après une victoire pour le héros qui a le plus compté. Courtes, dans leur caractère.
 
+import { WAVE_D_LINES } from './heroesWaveD';
+
 export const HERO_LINES: Record<string, string[]> = {
   aldric: [
     'Trois cents noms sur ce bouclier. Je ne compte pas en ajouter un.',
@@ -447,6 +449,7 @@ export const HERO_LINES: Record<string, string[]> = {
     'Je ne sers plus personne. Mais je reste.',
     'Plie la lumière. Disparais.',
   ],
+  ...WAVE_D_LINES, // vague D (v1.121.0)
 };
 
 /** Réplique suivante d'un héros (la citation de sa fiche, puis ses trois répliques). */

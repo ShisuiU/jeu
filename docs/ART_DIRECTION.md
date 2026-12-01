@@ -35,7 +35,7 @@ Le script produit `full.webp` (768×1152) et `portrait.webp` (recadrage buste 3:
 `src/assets/<heroes|enemies>/<id>/`. Format source conseillé : vertical 2:3 (1024×1536), tête dans
 le tiers supérieur. Illustrations générées dans le fichier Figma « Aeonfall — Illustrations des héros ».
 
-**Avancement :** les 88 héros ✓, les 40 ennemis ✓ (dont 17 boss), les 77 équipements ✓ et les 15 ressources du sac ✓, générés avec Figma (modèle gpt-image). Les ennemis n'utilisent que `portrait.webp`.
+**Avancement :** les 101 héros ✓ (vague D, 12 derniers portraits : décembre 2026), les 40 ennemis ✓ (dont 17 boss), les 77 équipements ✓ et les 15 ressources du sac ✓, générés avec Figma (modèle gpt-image). Les ennemis n'utilisent que `portrait.webp`.
 
 ## Modèle de prompt de génération
 
@@ -175,3 +175,20 @@ Femme d'une quarantaine d'années, peau brun foncé, visage serein, yeux clairs 
 Femme d'une trentaine d'années, visage pâle et marqué de fines cicatrices, cheveux noirs courts avec une mèche argentée, yeux violets luisants sous une capuche sombre. Exo-armure de plaques de céramique blanche fissurées d'où s'échappe une lumière violette du Néant, lignes cyan, longue cape violet sombre, dague de cristal réfracté, éclats de prisme autour de sa main. *(Portrait peint avec SpriteCook, v1.80.0.)*
 
 *Palette : #e9f3f7, #7fe7ff, #9a6bff · Faction : Ordre du Prisme*
+
+## Vagues A à D (50 héros, v1.68 → v1.121)
+
+Les apparences et palettes des héros des vagues sont dans `src/data/heroesWave{A,B,C,D}.ts` (champs `look` et `palette`). Portraits de la vague D, générés le 1er décembre 2026 avec le modèle de prompt ci-dessus (apparence traduite en anglais, ambiance de la faction) :
+
+- **Jehan Porte-Bannière** (`jehan`) — palette #8e1b2b, #d4a64a, #c9ccd2
+- **Pip Tourne-Clé** (`pip`) — palette #e9f3f7, #7fe7ff, #b0773a
+- **Agnès Fourche** (`agnes`) — palette #5a7a3a, #8a5a3a, #d8c9a0
+- **Oumar Vent-Sec** (`oumar`) — palette #c9a46a, #6b3a12, #e3c070
+- **Vigo Cendre-Lente** (`vigo`) — palette #1e1a1a, #ff6a1f, #9a6bff
+- **Nadja Ciel-Bas** (`nadja`) — palette #2a1650, #c7b6ff, #ffcf7a
+- **Bérangère Tour-de-Garde** (`berangere`) — palette #3a4a6a, #c9ccd2, #8e1b2b
+- **Kaïs Sable-Mouvant** (`kais`) — palette #d8b98a, #6b3a12, #4fa86a
+- **Théodric Marteau-Pâle** (`theodric`) — palette #c9ccd2, #8e1b2b, #5a4a3a
+- **Esmée Racine-Noire** (`esmee`) — palette #1f2a1a, #5a7a3a, #9a6bff
+- **Iolo Chant-des-Astres** (`iolo`) — palette #efe6ff, #ffcf7a, #2a1650
+- **Grimald Cœur-de-Forge** (`grimald`) — palette #2a1f1a, #ff6a1f, #8a8078

@@ -9,8 +9,8 @@ const ART = Object.keys(import.meta.glob('../src/assets/heroes/*/*.webp'));
 const hasArt = (id: string, kind: string) => ART.includes(`../src/assets/heroes/${id}/${kind}.webp`);
 
 describe('données des héros', () => {
-  it('89 héros aux identifiants uniques et cohérents', () => {
-    expect(HEROES).toHaveLength(89);
+  it('101 héros aux identifiants uniques et cohérents', () => {
+    expect(HEROES).toHaveLength(101); // les 100 du plan (docs/HEROES_PLAN.md) + Nyxa, Mythique ajoutée à part
     expect(new Set(HEROES.map((h) => h.id)).size).toBe(HEROES.length);
     const skillIds = HEROES.flatMap((h) => h.skills.map((s) => s.id));
     expect(new Set(skillIds).size).toBe(skillIds.length);
@@ -67,5 +67,25 @@ describe('statistiques', () => {
   it('niveau max par rang', () => {
     expect(maxLevelForRank(1)).toBe(10);
     expect(maxLevelForRank(6)).toBe(60);
+  });
+});
+
+describe('Répartition finale des héros (vague D, v1.121.0)', () => {
+  it('surtout des raretés basses : les doublons deviennent rares', () => {
+    const n = (r: string) => HEROES.filter((h) => h.rarity === r).length;
+    expect(n('common')).toBeGreaterThanOrEqual(28);
+    expect(n('uncommon')).toBeGreaterThanOrEqual(26);
+    expect(n('rare')).toBeGreaterThanOrEqual(22);
+    expect(n('common') + n('uncommon')).toBeGreaterThanOrEqual(2 * (n('epic') + n('legendary') + n('mythic')));
+  });
+  it('les 12 héros de la vague D sont jouables, avec portrait et répliques', async () => {
+    const { WAVE_D_HEROES } = await import('../src/data/heroesWaveD');
+    const { HERO_LINES } = await import('../src/data/heroLines');
+    for (const h of WAVE_D_HEROES) {
+      expect(HERO_BY_ID[h.id], h.id).toBeTruthy();
+      expect(HERO_LINES[h.id]?.length, h.id).toBe(3);
+      expect(hasArt(h.id, 'portrait'), h.id).toBe(true);
+      expect(hasArt(h.id, 'full'), h.id).toBe(true);
+    }
   });
 });
